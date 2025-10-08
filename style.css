@@ -1,0 +1,191 @@
+/* *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'inter',sans-serif;
+}
+
+body{
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    flex-direction: column;
+}
+
+.container{
+    max-width: 375px;
+    width: 90%;
+    background-color: hsl(0, 0%, 12%);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: hsl(0, 0%, 100%);
+    flex-direction: column;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    text-align: center;
+
+}
+
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+    color: aliceblue;
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+.container img{
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+}
+
+h4{
+    padding-top: 20px;
+    padding-bottom: 7px;
+}
+
+.place{
+    color: hsl(75, 94%, 57%);
+    font-weight: 700;
+    margin-top: 4px;
+    margin-bottom: 24px;
+}
+
+.front{
+    font-size: 14px;
+    word-spacing: 0px;
+    white-space: nowrap;
+    margin-bottom: 10px;
+}
+
+.button{
+    width: 100%; 
+    padding: 12px 20px;
+    border-radius: 8px;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    border: none;
+    margin: 10px;
+}
+
+.button:hover{
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%);
+    cursor: pointer;
+} */
+
+
+
+
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'inter',sans-serif;
+}
+
+/* Body: Set Flexbox to center the card and attribution as a vertical column */
+body{
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    flex-direction: column; /* Stacks the container and attribution */
+    justify-content: center; /* Centers content vertically */
+    align-items: center; /* Centers content horizontally */
+    min-height: 100vh; /* Ensures the body covers the entire viewport height */
+    margin: 0;
+    gap: 20px; /* Adds space between the card and the attribution text */
+}
+
+/* Container for the Card */
+.container{
+    max-width: 375px;
+    width: 90%;
+    background-color: hsl(0, 0%, 12%);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: hsl(0, 0%, 100%);
+    flex-direction: column;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+    color: aliceblue;
+}
+.attribution a { 
+    color: hsl(75, 94%, 57%); 
+}
+
+.container img{
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+}
+
+h4{
+    padding-top: 20px;
+    padding-bottom: 7px;
+}
+
+.place{
+    color: hsl(75, 94%, 57%);
+    font-weight: 700;
+    margin-top: 4px;
+    margin-bottom: 24px;
+}
+
+.front{
+    font-size: 14px;
+    /* Removed white-space: nowrap; to allow text to wrap gracefully on smaller screens */
+    margin-bottom: 10px;
+}
+
+/* New: Style the button wrapper (div.btn) to manage vertical spacing */
+.btn {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 16px; /* Clean spacing between buttons */
+    margin-top: 20px;
+}
+
+/* Button style adjustments */
+.button{
+    width: 100%; 
+    padding: 12px 20px;
+    border-radius: 8px;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    border: none;
+    /* Removed margin: 10px; from here as spacing is handled by the .btn gap */
+}
+
+.button:hover{
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%);
+    cursor: pointer;
+}
